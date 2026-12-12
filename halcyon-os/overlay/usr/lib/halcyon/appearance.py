@@ -23,8 +23,8 @@ import halcyon_ui as hui  # noqa: E402
 DEFAULTS = {
     "dark": False,
     "accent": "#3478f6",
-    "wallpaper": "/usr/share/backgrounds/halcyon/tidal.svg",
-    "wallpaper_dark": "/usr/share/backgrounds/halcyon/dusk.svg",
+    "wallpaper": "/usr/share/backgrounds/halcyon/tidal.png",
+    "wallpaper_dark": "/usr/share/backgrounds/halcyon/dusk.png",
     "follow_mode_wallpaper": True,
     "buttons": "left",
 }

@@ -107,7 +107,7 @@ class SettingsWindow(Gtk.ApplicationWindow):
         ("Default Apps", "preferences-desktop-default-applications", "defaults"),
         ("Users", "system-users", "users"),
         ("Software Update", "system-software-update", "updates"),
-        ("About", "help-about", "about"),
+        ("About", "dialog-information", "about"),
     ]
 
     def __init__(self, app):
@@ -216,13 +216,17 @@ class SettingsWindow(Gtk.ApplicationWindow):
         flow = Gtk.FlowBox(selection_mode=Gtk.SelectionMode.NONE,
                            max_children_per_line=4, row_spacing=10,
                            column_spacing=10)
-        seen = set()
+        # One entry per picture: prefer the pre-rendered PNG over its SVG.
+        chosen = {}
         for d in WALLPAPER_DIRS:
             for path in sorted(glob.glob(os.path.join(d, "*"))):
-                if path in seen or not path.lower().endswith(
-                        (".png", ".jpg", ".jpeg", ".svg", ".webp")):
+                stem, ext = os.path.splitext(path)
+                ext = ext.lower()
+                if ext not in (".png", ".jpg", ".jpeg", ".svg", ".webp"):
                     continue
-                seen.add(path)
+                if stem not in chosen or chosen[stem].endswith(".svg"):
+                    chosen[stem] = path
+        for path in chosen.values():
                 try:
                     pb = GdkPixbuf.Pixbuf.new_from_file_at_scale(path, 160, 100,
                                                                  False)

@@ -1,2 +1,3 @@
 #!/bin/sh
+export BAMF_DESKTOP_FILE_HINT=/usr/share/applications/halcyon-files.desktop
 exec /usr/bin/python3 /usr/lib/halcyon/files.py "$@"

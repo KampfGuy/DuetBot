@@ -8,3 +8,4 @@ Categories=System;
 Terminal=false
 StartupNotify=true
 NoDisplay=true
+StartupWMClass=halcyon-install

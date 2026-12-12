@@ -8,3 +8,4 @@ Categories=Utility;
 Terminal=false
 Keywords=search;spotlight;find;run;
 StartupNotify=false
+StartupWMClass=halcyon-beacon

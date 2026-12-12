@@ -2,9 +2,10 @@
 Type=Application
 Name=About This Computer
 Comment=System information
-Icon=help-about
+Icon=dialog-information
 Exec=halcyon-about
 Categories=System;
 Terminal=false
 StartupNotify=true
 NoDisplay=true
+StartupWMClass=halcyon-about

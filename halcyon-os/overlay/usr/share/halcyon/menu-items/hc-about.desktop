@@ -1,7 +1,7 @@
 [Desktop Entry]
 Type=Application
 Name=About This Computer
-Icon=help-about
+Icon=dialog-information
 Exec=halcyon-about
 Categories=X-Halcyon-System;
 Terminal=false

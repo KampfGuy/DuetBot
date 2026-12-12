@@ -142,7 +142,7 @@ class ControlCenter(Gtk.Application):
         return box
 
     def build(self):
-        self.win = hui.make_popup_window(self, WIDTH, HEIGHT)
+        self.win = hui.make_popup_window(self, WIDTH, -1)
         self.win.set_title("Control Center")
         self.win.connect("focus-out-event", lambda *_: self.win.hide())
         self.win.connect("key-press-event",
@@ -220,7 +220,8 @@ class ControlCenter(Gtk.Application):
             b.connect("clicked", lambda _b, a=argv: (self.win.hide(),
                                                      hui.spawn(a)))
             row.pack_start(b, True, True, 0)
-        outer.pack_end(row, False, False, 0)
+        row.set_margin_top(6)
+        outer.pack_start(row, False, False, 0)
 
 
 if __name__ == "__main__":

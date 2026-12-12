@@ -103,7 +103,7 @@ for f in /usr/share/backgrounds/xfce/xfce-shapes.svg /usr/share/backgrounds/xfce
          /usr/share/backgrounds/xfce/xfce-verticals.png /usr/share/backgrounds/xfce/xfce-blue.jpg; do
     if [ -e "$f" ] && ! dpkg-divert --list "$f" | grep -q .; then
         dpkg-divert --local --rename --add "$f"
-        ln -sf /usr/share/backgrounds/halcyon/tidal.svg "$f"
+        ln -sf /usr/share/backgrounds/halcyon/tidal.png "$f"
     fi
 done
 
@@ -134,10 +134,19 @@ glib-compile-schemas /usr/share/glib-2.0/schemas
 update-desktop-database -q /usr/share/applications /usr/local/share/applications || true
 # Hide Thunar from menus: Halcyon Files is the file manager (xfdesktop still
 # uses Thunar's D-Bus service behind the scenes).
-for app in thunar thunar-bulk-rename thunar-settings xfce4-file-manager; do
+for app in thunar thunar-bulk-rename thunar-settings xfce4-file-manager \
+           xfce4-terminal-emulator xfce4-web-browser xfce4-mail-reader \
+           debian-xterm debian-uxterm display-im6.q16 xfce4-run; do
     if [ -f /usr/share/applications/$app.desktop ]; then
         sed -e '/^NoDisplay=/d' -e 's/^\[Desktop Entry\]$/[Desktop Entry]\nNoDisplay=true/' \
             /usr/share/applications/$app.desktop > /usr/local/share/applications/$app.desktop
+    fi
+done
+# Friendlier names for a few stock apps.
+for pair in "xfce4-terminal:Terminal" "org.xfce.mousepad:Text Editor" "org.xfce.ristretto:Image Viewer"; do
+    id=${pair%%:*}; name=${pair#*:}
+    if [ -f /usr/share/applications/$id.desktop ]; then
+        sed "0,/^Name=/s/^Name=.*/Name=$name/" /usr/share/applications/$id.desktop > /usr/local/share/applications/$id.desktop
     fi
 done
 # Default session for LightDM & casper's live autologin.

@@ -86,7 +86,7 @@ tooltip, tooltip.background { border-radius: 8px; }
 
 /* ---------- Halcyon popups (Start, Beacon, Control Center) ---------- */
 window.hc-popup {
-  background-color: alpha(@theme_bg_color, 0.96);
+  background-color: alpha(@theme_bg_color, 0.985);
   border: 1px solid alpha(@theme_fg_color, 0.14);
   border-radius: 16px;
 }

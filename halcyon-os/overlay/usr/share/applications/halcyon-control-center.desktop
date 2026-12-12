@@ -8,3 +8,4 @@ Categories=Settings;
 Terminal=false
 NoDisplay=true
 StartupNotify=false
+StartupWMClass=halcyon-control-center

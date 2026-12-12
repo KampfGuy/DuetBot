@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Beacon Search
+Comment=Search apps and files (Super+Space)
+Icon=system-search-symbolic
+Exec=halcyon-beacon
+Terminal=false
+StartupNotify=false

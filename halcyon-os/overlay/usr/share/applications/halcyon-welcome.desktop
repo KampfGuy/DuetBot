@@ -2,7 +2,7 @@
 Type=Application
 Name=Welcome
 Comment=Tour of Halcyon OS
-Icon=halcyon-logo
+Icon=system-help
 Exec=halcyon-welcome
 Categories=System;
 Terminal=false

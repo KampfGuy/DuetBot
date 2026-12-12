@@ -68,6 +68,9 @@ def load_css():
 def init_app(prgname, display_name):
     GLib.set_prgname(prgname)
     GLib.set_application_name(display_name)
+    # WM_CLASS must match StartupWMClass in the .desktop file so the dock
+    # and the top bar recognise the window.
+    Gdk.set_program_class(prgname)
     load_css()
 
 
@@ -205,7 +208,7 @@ def place_popup(window, width, height, where):
         y = geo.y + 6
     elif where == "bottom-center":
         x = geo.x + (geo.width - width) // 2
-        y = geo.y + geo.height - height - 12
+        y = geo.y + geo.height - height - 96  # sit above the dock
     else:  # top-center
         x = geo.x + (geo.width - width) // 2
         y = geo.y + int(geo.height * 0.18)

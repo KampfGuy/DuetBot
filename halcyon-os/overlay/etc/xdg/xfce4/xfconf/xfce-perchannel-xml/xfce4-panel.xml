@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Halcyon top bar:  [logo menu][active app] ........ [tray][sound][power][search][control center][notifications][clock] -->
+<!-- Halcyon top bar:  [logo menu][active app] ........ [tray][sound][search][control center][notifications][clock] -->
 <channel name="xfce4-panel" version="1.0">
   <property name="configver" type="int" value="2"/>
   <property name="panels" type="array">
@@ -28,7 +28,6 @@
         <value type="int" value="3"/>
         <value type="int" value="4"/>
         <value type="int" value="5"/>
-        <value type="int" value="6"/>
         <value type="int" value="7"/>
         <value type="int" value="8"/>
         <value type="int" value="9"/>
@@ -69,7 +68,6 @@
       <property name="show-notifications" type="bool" value="true"/>
       <property name="mixer-command" type="string" value="pavucontrol"/>
     </property>
-    <property name="plugin-6" type="string" value="power-manager-plugin"/>
     <property name="plugin-7" type="string" value="launcher">
       <property name="items" type="array">
         <value type="string" value="beacon.desktop"/>

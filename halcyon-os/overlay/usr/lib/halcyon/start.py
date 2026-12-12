@@ -12,7 +12,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import halcyon_ui as hui  # noqa: E402
 from halcyon_ui import Gdk, Gio, GLib, Gtk  # noqa: E402
 
-WIDTH, HEIGHT = 660, 640
+WIDTH, HEIGHT = 660, 600
 DEFAULT_PINNED = [
     "halcyon-files.desktop", "org.gnome.Epiphany.desktop",
     "halcyon-jotter.desktop", "xfce4-terminal.desktop",

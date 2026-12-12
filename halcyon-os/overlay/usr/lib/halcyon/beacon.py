@@ -212,6 +212,7 @@ class Beacon(Gtk.Application):
         q = self.entry.get_text().strip()
         ql = q.lower()
         if not q:
+            self.scroll.set_min_content_height(0)
             self.scroll.hide()
             self.win.resize(WIDTH, 80)
             return
@@ -267,6 +268,8 @@ class Beacon(Gtk.Application):
         first = self.results.get_row_at_index(0)
         if first:
             self.results.select_row(first)
+        _min, natural = self.results.get_preferred_height()
+        self.scroll.set_min_content_height(min(natural, HEIGHT - 90))
         self.win.resize(WIDTH, 80)
 
     def on_key(self, _w, event):
