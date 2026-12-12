@@ -31,7 +31,7 @@ def page(icon, title, text):
 class Welcome(Gtk.ApplicationWindow):
     def __init__(self, app):
         super().__init__(application=app, title="Welcome")
-        self.set_default_size(760, 520)
+        self.set_default_size(720, 470)
         self.set_resizable(False)
         self.set_position(Gtk.WindowPosition.CENTER)
         hb = Gtk.HeaderBar(show_close_button=True)
