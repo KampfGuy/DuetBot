@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=System Settings…
+Icon=preferences-system
+Exec=halcyon-settings
+Categories=X-Halcyon-System;
+Terminal=false
+StartupNotify=false

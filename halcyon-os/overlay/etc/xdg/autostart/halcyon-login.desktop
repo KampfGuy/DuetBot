@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Halcyon login tasks
+Exec=/usr/lib/halcyon/login-tasks
+OnlyShowIn=XFCE;
+NoDisplay=true
+X-XFCE-Autostart-Override=true
+

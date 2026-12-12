@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Activity
+Comment=See and end running apps, and watch performance
+Icon=utilities-system-monitor
+Exec=halcyon-activity
+Categories=System;Monitor;
+Terminal=false
+StartupNotify=true
+Keywords=task manager;activity monitor;processes;kill;cpu;memory;
+StartupWMClass=halcyon-activity

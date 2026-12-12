@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Jotter
+Comment=Quick notes that save themselves
+Icon=accessories-notes
+Exec=halcyon-jotter
+Categories=Office;Utility;
+Terminal=false
+StartupNotify=true
+Keywords=notes;memo;text;
+StartupWMClass=halcyon-jotter

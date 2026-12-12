@@ -1,0 +1,28 @@
+#!/bin/bash
+# Prints the focused app's name for the top bar (xfce4-genmon-plugin).
+cache="${XDG_RUNTIME_DIR:-/tmp}/halcyon-appnames"
+id=$(xprop -root _NET_ACTIVE_WINDOW 2>/dev/null | awk '{print $NF}')
+cls=""
+if [ -n "$id" ] && [ "$id" != "0x0" ]; then
+    cls=$(xprop -id "$id" WM_CLASS 2>/dev/null | sed -n 's/.*= "\([^"]*\)", "\([^"]*\)".*/\2/p')
+fi
+case "$cls" in
+    ""|Xfdesktop|xfdesktop|Xfce4-panel|Plank|plank) name="Files" ;;
+    *)
+        name=$(grep -m1 "^${cls}=" "$cache" 2>/dev/null | cut -d= -f2-)
+        if [ -z "$name" ]; then
+            lc=$(printf '%s' "$cls" | tr 'A-Z' 'a-z')
+            file=$(grep -lis "^StartupWMClass=${cls}\$" /usr/share/applications/*.desktop \
+                   /usr/local/share/applications/*.desktop 2>/dev/null | head -n1)
+            [ -z "$file" ] && for d in /usr/local/share/applications /usr/share/applications; do
+                for f in "$d/$lc.desktop" "$d"/*."$lc".desktop "$d"/org.*."$cls".desktop; do
+                    [ -f "$f" ] && { file=$f; break 2; }
+                done
+            done
+            [ -n "$file" ] && name=$(grep -m1 '^Name=' "$file" | cut -d= -f2-)
+            [ -z "$name" ] && name=$(printf '%s' "$cls" | sed 's/^halcyon-//; s/[-_]/ /g; s/\b\(.\)/\u\1/g')
+            printf '%s=%s\n' "$cls" "$name" >> "$cache"
+        fi ;;
+esac
+name=${name//&/&amp;}; name=${name//</&lt;}
+printf '<txt> <b>%s</b></txt><tool></tool>\n' "$name"

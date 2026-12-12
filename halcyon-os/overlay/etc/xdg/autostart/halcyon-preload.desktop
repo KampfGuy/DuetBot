@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Halcyon quick launchers
+Exec=sh -c 'halcyon-beacon --preload & halcyon-start --preload & halcyon-control-center --preload &'
+OnlyShowIn=XFCE;
+NoDisplay=true
+X-XFCE-Autostart-Override=true
+

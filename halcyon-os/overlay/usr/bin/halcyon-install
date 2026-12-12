@@ -1,0 +1,8 @@
+#!/bin/sh
+# Launch the graphical installer from the live session.
+if ! command -v calamares >/dev/null; then
+    notify-send -i dialog-error "Installer missing" "Calamares is not installed."
+    exit 1
+fi
+exec pkexec env DISPLAY="$DISPLAY" XAUTHORITY="$XAUTHORITY" \
+    QT_QPA_PLATFORMTHEME=gtk3 calamares "$@"

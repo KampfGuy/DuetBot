@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Beacon Search
+Comment=Find apps, files and quick answers
+Icon=system-search
+Exec=halcyon-beacon
+Categories=Utility;
+Terminal=false
+Keywords=search;spotlight;find;run;
+StartupNotify=false

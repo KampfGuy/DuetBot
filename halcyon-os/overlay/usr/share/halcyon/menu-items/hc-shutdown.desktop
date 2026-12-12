@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Shut Down…
+Icon=system-shutdown
+Exec=xfce4-session-logout --halt
+Categories=X-Halcyon-System;
+Terminal=false
+StartupNotify=false

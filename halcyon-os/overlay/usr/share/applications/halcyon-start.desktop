@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Start
+Comment=Your apps, pinned and searchable
+Icon=view-app-grid
+Exec=halcyon-start
+Categories=Utility;
+Terminal=false
+Keywords=start;launchpad;apps;menu;
+StartupNotify=false
+NoDisplay=true

@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Files
+Comment=Browse your files and drives
+Icon=system-file-manager
+Exec=halcyon-files %U
+Categories=System;FileTools;FileManager;
+Terminal=false
+StartupNotify=true
+MimeType=inode/directory;
+Keywords=folder;explorer;finder;browse;
+StartupWMClass=halcyon-files

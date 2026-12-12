@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=About This Computer
+Icon=help-about
+Exec=halcyon-about
+Categories=X-Halcyon-System;
+Terminal=false
+StartupNotify=false

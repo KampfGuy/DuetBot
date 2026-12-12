@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Game Hub
+Comment=Get Steam and Windows games running
+Icon=applications-games
+Exec=halcyon-gamehub
+Categories=Game;
+Terminal=false
+StartupNotify=true
+Keywords=steam;proton;games;wine;
+StartupWMClass=halcyon-gamehub

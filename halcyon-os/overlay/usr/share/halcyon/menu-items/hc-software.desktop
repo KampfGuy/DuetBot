@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=App Store…
+Icon=org.gnome.Software
+Exec=gnome-software
+Categories=X-Halcyon-System;
+Terminal=false
+StartupNotify=false

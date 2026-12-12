@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Welcome
+Comment=Tour of Halcyon OS
+Icon=halcyon-logo
+Exec=halcyon-welcome
+Categories=System;
+Terminal=false
+StartupNotify=true
+StartupWMClass=halcyon-welcome

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#3478f6"/><stop offset="1" stop-color="#6b4ef0"/></linearGradient></defs>
+  <rect width="800" height="440" rx="18" fill="url(#g)"/>
+  <text x="60" y="190" font-family="Inter" font-weight="700" font-size="40" fill="#fff">Familiar from day one</text>
+  <text x="60" y="240" font-family="Inter" font-size="20" fill="#fff" fill-opacity="0.85">A dock, a top bar and Beacon search (Super+Space),</text>
+  <text x="60" y="272" font-family="Inter" font-size="20" fill="#fff" fill-opacity="0.85">plus a Start menu and window snapping.</text>
+</svg>

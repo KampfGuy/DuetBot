@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=Halcyon-Dark
+Comment=Halcyon OS theme
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=Halcyon-Dark
+MetacityTheme=Halcyon-Dark
+IconTheme=Papirus
+CursorTheme=DMZ-White
+ButtonLayout=close,minimize,maximize:

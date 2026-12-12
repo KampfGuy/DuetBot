@@ -1,0 +1,112 @@
+/* Halcyon OS - shared GTK 3 styling layered on top of Adwaita.
+ * @halcyon_accent, @hc_header and @hc_header_border are defined by the
+ * light/dark entry files. The user's accent choice (Settings) re-defines
+ * @halcyon_accent in ~/.config/gtk-3.0/gtk.css. */
+
+* { -gtk-outline-radius: 7px; }
+
+/* ---------- headerbars / title bars ---------- */
+headerbar, .titlebar:not(headerbar) {
+  background-image: none;
+  background-color: @hc_header;
+  border-bottom: 1px solid @hc_header_border;
+  box-shadow: none;
+  min-height: 40px;
+  padding: 0 10px;
+}
+headerbar:backdrop { background-color: @hc_header; }
+headerbar .title { font-weight: 700; }
+headerbar entry, headerbar button:not(.titlebutton) { min-height: 26px; }
+.maximized headerbar, .tiled headerbar { border-radius: 0; }
+
+/* Window controls: three coloured beads. Glyphs appear on hover. */
+headerbar button.titlebutton,
+.titlebar button.titlebutton {
+  min-width: 14px; min-height: 14px; padding: 0; margin: 0 3px;
+  border-radius: 99px; border: none; box-shadow: none;
+  background-image: none; color: transparent; -gtk-icon-shadow: none;
+  -gtk-icon-transform: scale(0.62);
+}
+headerbar button.titlebutton.close    { background-color: #f2615a; }
+headerbar button.titlebutton.minimize { background-color: #f6bd3b; }
+headerbar button.titlebutton.maximize { background-color: #45c15a; }
+headerbar:hover button.titlebutton { color: alpha(black, 0.55); }
+headerbar:backdrop button.titlebutton {
+  background-color: alpha(@theme_fg_color, 0.16);
+}
+headerbar:backdrop:hover button.titlebutton.close    { background-color: #f2615a; }
+headerbar:backdrop:hover button.titlebutton.minimize { background-color: #f6bd3b; }
+headerbar:backdrop:hover button.titlebutton.maximize { background-color: #45c15a; }
+
+/* ---------- controls ---------- */
+button, entry, combobox button, spinbutton { border-radius: 7px; }
+button.suggested-action {
+  background-image: none; background-color: @halcyon_accent;
+  border-color: shade(@halcyon_accent, 0.85); color: white;
+  text-shadow: none;
+}
+button.suggested-action:hover { background-color: shade(@halcyon_accent, 1.08); }
+button.suggested-action:active { background-color: shade(@halcyon_accent, 0.9); }
+entry:focus, spinbutton:focus {
+  border-color: @halcyon_accent;
+  box-shadow: inset 0 0 0 1px @halcyon_accent;
+}
+switch:checked { background-color: @halcyon_accent; border-color: shade(@halcyon_accent, 0.85); }
+check:checked, radio:checked, check:indeterminate {
+  background-image: none; background-color: @halcyon_accent;
+  border-color: shade(@halcyon_accent, 0.85); color: white;
+}
+scale highlight, progressbar progress, levelbar block.filled {
+  background-image: none; background-color: @halcyon_accent;
+  border-color: @halcyon_accent;
+}
+scale slider { border-radius: 99px; }
+
+/* ---------- selection ---------- */
+selection, *:selected,
+.view:selected, .view text:selected, textview text selection,
+treeview.view:selected, iconview:selected,
+row:selected, list row:selected, flowboxchild:selected {
+  background-color: @halcyon_accent; color: white;
+}
+iconview:selected, iconview.view:selected { border-radius: 8px; }
+list row, listbox row { border-radius: 0; }
+placessidebar row:selected, .sidebar row:selected { border-radius: 7px; }
+
+/* ---------- menus & popovers ---------- */
+menu, .menu, .context-menu {
+  border-radius: 10px; padding: 5px; border: 1px solid alpha(@theme_fg_color, 0.12);
+}
+menuitem { border-radius: 6px; padding: 5px 12px; min-height: 18px; }
+menu menuitem:hover, .menu menuitem:hover { background-color: @halcyon_accent; color: white; }
+menu menuitem:hover label, menu menuitem:hover accelerator { color: white; }
+popover { border-radius: 12px; }
+popover.menu modelbutton:hover { background-color: @halcyon_accent; color: white; border-radius: 6px; }
+tooltip, tooltip.background { border-radius: 8px; }
+
+/* ---------- Halcyon popups (Start, Beacon, Control Center) ---------- */
+window.hc-popup {
+  background-color: alpha(@theme_bg_color, 0.96);
+  border: 1px solid alpha(@theme_fg_color, 0.14);
+  border-radius: 16px;
+}
+
+/* ---------- top bar (xfce4-panel) ---------- */
+.xfce4-panel.background { border: none; }
+.xfce4-panel button { border-radius: 6px; padding: 1px 6px; }
+.xfce4-panel button:hover { background-color: alpha(@theme_fg_color, 0.10); }
+.xfce4-panel button:checked { background-color: alpha(@theme_fg_color, 0.16); color: @theme_fg_color; }
+.xfce4-panel label { font-weight: 500; }
+
+/* ---------- notifications (xfce4-notifyd) ---------- */
+#XfceNotifyWindow {
+  border-radius: 14px; padding: 4px;
+  background-color: alpha(@theme_bg_color, 0.96);
+  border: 1px solid alpha(@theme_fg_color, 0.12);
+}
+#XfceNotifyWindow #summary { font-weight: 700; }
+#XfceNotifyWindow button { border-radius: 8px; }
+
+/* ---------- desktop icons ---------- */
+XfdesktopIconView.view { background: transparent; color: white; text-shadow: 0 1px 2px alpha(black, 0.7); }
+XfdesktopIconView.view:selected { background-color: alpha(@halcyon_accent, 0.6); border-radius: 6px; }

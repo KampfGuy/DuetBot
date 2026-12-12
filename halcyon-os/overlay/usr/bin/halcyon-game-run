@@ -1,0 +1,9 @@
+#!/bin/bash
+# Steam launch option helper:   halcyon-game-run %command%
+# Applies Halcyon's per-machine graphics settings and GameMode, then runs
+# the game.
+. /usr/lib/halcyon/gaming-env.sh
+if [ "$HALCYON_GAMEMODE" = "1" ] && command -v gamemoderun >/dev/null; then
+    set -- gamemoderun "$@"
+fi
+exec "$@"

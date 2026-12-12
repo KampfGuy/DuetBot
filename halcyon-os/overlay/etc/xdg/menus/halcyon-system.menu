@@ -1,0 +1,25 @@
+<!DOCTYPE Menu PUBLIC "-//freedesktop//DTD Menu 1.0//EN"
+  "http://www.freedesktop.org/standards/menu-spec/1.0/menu.dtd">
+<!-- The menu behind the Halcyon logo in the top-left corner. -->
+<Menu>
+  <Name>Halcyon</Name>
+  <AppDir>/usr/share/halcyon/menu-items</AppDir>
+  <Include>
+    <Category>X-Halcyon-System</Category>
+  </Include>
+  <Layout>
+    <Filename>hc-about.desktop</Filename>
+    <Separator/>
+    <Filename>hc-settings.desktop</Filename>
+    <Filename>hc-software.desktop</Filename>
+    <Separator/>
+    <Filename>hc-forcequit.desktop</Filename>
+    <Separator/>
+    <Filename>hc-sleep.desktop</Filename>
+    <Filename>hc-restart.desktop</Filename>
+    <Filename>hc-shutdown.desktop</Filename>
+    <Separator/>
+    <Filename>hc-lock.desktop</Filename>
+    <Filename>hc-logout.desktop</Filename>
+  </Layout>
+</Menu>

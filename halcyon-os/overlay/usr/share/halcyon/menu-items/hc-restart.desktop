@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Restart…
+Icon=system-reboot
+Exec=xfce4-session-logout --reboot
+Categories=X-Halcyon-System;
+Terminal=false
+StartupNotify=false

@@ -1,0 +1,5 @@
+@import url("resource:///org/gtk/libgtk/theme/Adwaita/gtk-contained.css");
+@define-color halcyon_accent #3478f6;
+@define-color hc_header #ececee;
+@define-color hc_header_border #d6d6da;
+@import url("halcyon-common.css");

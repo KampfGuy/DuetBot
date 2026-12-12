@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Settings
+Comment=Customise Halcyon
+Icon=preferences-system
+Exec=halcyon-settings
+Categories=Settings;
+Terminal=false
+StartupNotify=true
+Keywords=preferences;control panel;system;appearance;wallpaper;dock;
+StartupWMClass=halcyon-settings

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Halcyon
+Comment=The Halcyon OS desktop
+Exec=halcyon-session
+TryExec=halcyon-session
+Icon=halcyon-logo
+Type=Application
+DesktopNames=XFCE

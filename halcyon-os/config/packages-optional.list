@@ -1,0 +1,20 @@
+# Nice-to-have packages: each is tried on its own and skipped if unavailable.
+xfce4-screensaver
+brightnessctl
+playerctl
+celluloid
+gamemode
+mangohud
+wine
+wine64
+wine32:i386
+winetricks
+inxi
+mugshot
+ubuntu-drivers-common
+policykit-1-gnome
+mesa-va-drivers
+plocate
+qt6-gtk-platformtheme
+qt5-gtk-platformtheme
+gnome-text-editor

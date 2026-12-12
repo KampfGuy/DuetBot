@@ -1,0 +1,15 @@
+#!/bin/bash
+# Start Steam with settings that suit this machine (bare metal or a VM).
+. /usr/lib/halcyon/gaming-env.sh
+args=()
+if [ -n "$HALCYON_VIRT" ]; then
+    # Steam's built-in browser UI can render as a black window in VMs that
+    # have no real GPU; software compositing avoids that.
+    args+=(-cef-disable-gpu -cef-disable-gpu-compositing)
+fi
+for steam in /usr/games/steam /usr/bin/steam; do
+    [ -x "$steam" ] && exec "$steam" "${args[@]}" "$@"
+done
+notify-send -i steam "Steam isn't installed" \
+    "Install it with: sudo apt install steam-installer" 2>/dev/null
+exit 1

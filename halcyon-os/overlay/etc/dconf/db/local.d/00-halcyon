@@ -1,0 +1,35 @@
+# Halcyon OS system-wide defaults (users can still change them).
+[net/launchpad/plank/docks/dock1]
+theme='Halcyon'
+icon-size=50
+zoom-enabled=true
+zoom-percent=145
+hide-mode='dodge-maximized'
+position='bottom'
+alignment='center'
+items-alignment='center'
+offset=0
+pressure-reveal=false
+show-dock-item=false
+lock-items=false
+current-workspace-only=false
+dock-items=['halcyon-start.dockitem', 'files.dockitem', 'web.dockitem', 'jotter.dockitem', 'terminal.dockitem', 'gamehub.dockitem', 'steam.dockitem', 'activity.dockitem', 'settings.dockitem', 'software.dockitem', 'trash.dockitem']
+
+[org/gnome/desktop/interface]
+gtk-theme='Halcyon'
+icon-theme='Papirus'
+cursor-theme='DMZ-White'
+font-name='Inter 10'
+monospace-font-name='JetBrains Mono 10'
+color-scheme='default'
+clock-format='12h'
+
+[org/gnome/desktop/wm/preferences]
+button-layout='close,minimize,maximize:menu'
+
+[org/gnome/software]
+download-updates=false
+first-run=false
+
+[org/gnome/Epiphany]
+homepage-url='https://duckduckgo.com'

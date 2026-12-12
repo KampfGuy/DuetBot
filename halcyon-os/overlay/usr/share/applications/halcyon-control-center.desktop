@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Control Center
+Comment=Wi-Fi, Bluetooth, sound and quick toggles
+Icon=preferences-system
+Exec=halcyon-control-center
+Categories=Settings;
+Terminal=false
+NoDisplay=true
+StartupNotify=false

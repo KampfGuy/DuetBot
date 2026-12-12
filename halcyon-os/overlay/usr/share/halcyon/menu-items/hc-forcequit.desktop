@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Force Quit…
+Icon=process-stop
+Exec=halcyon-activity
+Categories=X-Halcyon-System;
+Terminal=false
+StartupNotify=false

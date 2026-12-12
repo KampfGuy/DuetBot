@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Sleep
+Icon=system-suspend
+Exec=xfce4-session-logout --suspend
+Categories=X-Halcyon-System;
+Terminal=false
+StartupNotify=false

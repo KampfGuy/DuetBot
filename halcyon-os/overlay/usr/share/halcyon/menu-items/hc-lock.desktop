@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Lock Screen
+Icon=system-lock-screen
+Exec=xflock4
+Categories=X-Halcyon-System;
+Terminal=false
+StartupNotify=false

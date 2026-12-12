@@ -1,0 +1,24 @@
+#!/bin/sh
+# Runs once per login, after the desktop has started.
+mkdir -p "$HOME/.config/halcyon"
+xdg-user-dirs-update 2>/dev/null
+
+# Live session: put a trusted "Install Halcyon OS" icon on the desktop.
+if grep -q "boot=casper" /proc/cmdline 2>/dev/null; then
+    desk=$(xdg-user-dir DESKTOP 2>/dev/null || echo "$HOME/Desktop")
+    mkdir -p "$desk"
+    launcher="$desk/install-halcyon.desktop"
+    if [ ! -e "$launcher" ]; then
+        sed 's/^NoDisplay=true$//' /usr/share/applications/halcyon-install.desktop > "$launcher"
+        chmod +x "$launcher"
+        # xfdesktop only runs launchers whose checksum it has recorded.
+        sum=$(sha256sum "$launcher" | cut -d' ' -f1)
+        gio set -t string "$launcher" metadata::xfce-exe-checksum "$sum" 2>/dev/null
+    fi
+fi
+
+# Apply the saved look (theme, accent, wallpaper on every monitor) once
+# xfdesktop and the panel are up.
+sleep 2
+halcyon-appearance apply
+exit 0

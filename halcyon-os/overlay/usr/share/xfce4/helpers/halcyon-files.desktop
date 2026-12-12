@@ -1,0 +1,10 @@
+[Desktop Entry]
+NoDisplay=true
+Version=1.0
+Encoding=UTF-8
+Type=X-XFCE-Helper
+X-XFCE-Category=FileManager
+X-XFCE-CommandsWithParameter=halcyon-files "%s"
+Icon=system-file-manager
+Name=Halcyon Files
+X-XFCE-Commands=halcyon-files

@@ -1,0 +1,5 @@
+Command=/usr/lib/halcyon/active-app
+UseLabel=0
+Text=
+UpdatePeriod=750
+Font=Inter Bold 10

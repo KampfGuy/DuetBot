@@ -1,0 +1,12 @@
+#!/bin/sh
+# Halcyon OS desktop session: Xfce core + Halcyon shell.
+export XDG_SESSION_DESKTOP=halcyon
+export XDG_CURRENT_DESKTOP=XFCE
+export DESKTOP_SESSION=halcyon
+export XDG_MENU_PREFIX=xfce-
+export GTK_OVERLAY_SCROLLING=1
+export QT_QPA_PLATFORMTHEME=gtk3
+export MOZ_USE_XINPUT2=1
+# Proton/Steam graphics defaults for this machine (VM-aware)
+. /usr/lib/halcyon/gaming-env.sh
+exec startxfce4

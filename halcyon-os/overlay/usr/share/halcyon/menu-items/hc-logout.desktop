@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Log Out…
+Icon=system-log-out
+Exec=xfce4-session-logout --logout
+Categories=X-Halcyon-System;
+Terminal=false
+StartupNotify=false
