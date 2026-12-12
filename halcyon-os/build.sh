@@ -121,7 +121,7 @@ build_iso() {
 
     log "Writing hybrid BIOS + UEFI ISO"
     grub-mkrescue -o "$OUT/$ISO_NAME" "$ISODIR" -- \
-        -volid "$ISO_LABEL" -iso-level 3
+        -volid "$ISO_LABEL"
     (cd "$OUT" && sha256sum "$ISO_NAME" > "$ISO_NAME.sha256")
     log "Done: $OUT/$ISO_NAME ($(du -h "$OUT/$ISO_NAME" | cut -f1))"
 }
