@@ -1,0 +1,3 @@
+# Virtual machines (VirtualBox, QEMU) often expose an empty floppy drive.
+# Keep it off the desktop and out of Files.
+SUBSYSTEM=="block", KERNEL=="fd[0-9]*", ENV{UDISKS_IGNORE}="1"

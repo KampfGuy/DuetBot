@@ -291,7 +291,7 @@ class SettingsWindow(Gtk.ApplicationWindow):
                            ("intelligent", "When a window overlaps it"),
                            ("auto", "Always (show on hover)")):
             hide.append(key, label)
-        hide.set_active_id(gs_get("hide-mode", "dodge-maximized"))
+        hide.set_active_id(gs_get("hide-mode", "intelligent"))
         hide.connect("changed", lambda cb: gs_set("hide-mode",
                                                   cb.get_active_id()))
         c.pack_start(option_row("Hide the dock", hide), False, False, 0)
